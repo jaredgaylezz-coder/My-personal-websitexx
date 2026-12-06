@@ -1,0 +1,195 @@
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GilakNept | Create Account</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="welcome">
+
+            <div class="logo">GILAK<span>NEPT</span></div>
+
+            <div class="welcome-content">
+                <p class="small-title">YOUR STORY IS FAR FROM OVER.</p>
+
+                <h1>You want<br>to know more<br> about me?</h1>
+
+                <p class="description">
+                    Join my community and create your own journey.
+                    And play my games.
+                </p>
+
+            </div>
+
+            <div class="welcome-footer">
+                <p style="font-weight: bold;">GilakNept Community</p>
+                <span>2026 GilakNept</span>
+            </div>
+
+        </div>
+
+        <div class="register">
+
+            <div class="top-link">
+                <span>Already a member?</span>
+                <a href="login.html">Log In</a>
+            </div>
+
+            <div class="form-header">
+                <p class="form-label">GET STARTED TODAY</p>
+                <h2>Create Account</h2>
+                <p class="subtitle">
+                    Fill in your details and join Nept's community.
+                </p>
+            </div>
+
+            <form action="register.php" method="POST" enctype="multipart/form-data">
+
+                <div class="row">
+
+                    <div class="input-group">
+                        <label>First Name</label>
+                        <input type="text" name="firstname" required placeholder="Juan">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Last Name</label>
+                        <input type="text" name="lastname" required placeholder="Dela Cruz">
+                    </div>
+
+                </div>
+
+                <div class="input-group">
+                    <label>Username</label>
+                    <input type="text" name="username" minlength="5" maxlength="12" required placeholder="Choose a username">
+                </div>
+
+                <div class="row">
+
+                    <div class="input-group">
+                        <label>Password</label>
+                        <input type="password" name="password" minlength="8" maxlength="16" required placeholder="Create password">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Confirm Password</label>
+                        <input type="password" name="confirm_password" minlength="8" maxlength="16" required placeholder="Confirm password">
+                    </div>
+
+                </div>
+
+                <div class="input-group">
+                    <label>Email Address</label>
+                    <input type="email" name="email" required placeholder="example@email.com">
+                </div>
+
+                <div class="row">
+
+                    <div class="input-group">
+                        <label>Mobile Number</label>
+                        <input type="tel" name="mobile" required placeholder="09XXXXXXXXX">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Gender</label>
+
+                        <div class="option-group">
+                            <label class="option">
+                                <input type="radio" name="gender" value="Male" required>
+                                Male
+                            </label>
+
+                            <label class="option">
+                                <input type="radio" name="gender" value="Female">
+                                Female
+                            </label>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="row">
+
+                    <div class="input-group">
+                        <label>Language Spoken</label>
+
+                        <div class="option-group">
+                            <label class="option">
+                                <input type="checkbox" name="language[]" value="Cebuano">
+                                Cebuano
+                            </label>
+
+                            <label class="option">
+                                <input type="checkbox" name="language[]" value="Tagalog">
+                                Tagalog
+                            </label>
+
+                            <label class="option">
+                                <input type="checkbox" name="language[]" value="English">
+                                English
+                            </label>
+
+                            <label class="option">
+                                <input type="checkbox" name="language[]" value="Others">
+                                Others
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Religion</label>
+
+                        <select name="religion" required>
+                            <option value="">Select Religion</option>
+                            <option value="Roman Catholic">Roman Catholic</option>
+                            <option value="Christian">Christian</option>
+                            <option value="Islam">Islam</option>
+                            <option value="INC">INC</option>
+                            <option value="Others">Others</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="row">
+
+                    <div class="input-group">
+                        <label>Address</label>
+                        <textarea name="address" rows="3" placeholder="Enter your address"></textarea>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Date of Birth</label>
+                        <input type="date" name="birthday" required>
+                    </div>
+
+                </div>
+
+                <button type="submit" class="main-button">
+                    Create My Account <span></span>
+                </button>
+
+                <button type="reset" class="reset-button">
+                    Clear Form
+                </button>
+
+                <p class="bottom-text">
+                    By creating an account, you can join GilakNept.
+                </p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
+```
